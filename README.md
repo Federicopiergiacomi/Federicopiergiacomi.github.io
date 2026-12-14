@@ -19,5 +19,6 @@ Across these experiences I learned to listen closely to clients, handle their re
 ### Beyond the work
 
 Off the clock, my playlists are a mix of rock, Italian songwriting (*cantautorato*), and jazz — effortlessly jumping from the folk-rock irony of [**Los Massadores**](https://open.spotify.com/artist/6tC2s8eG0h8e8d3K0f4l9Z) to the late-night melancholy of [**Chet Baker**](https://open.spotify.com/artist/3rxeQlsv0Sc2nyRVz5647V).
+Reading keeps feeding my curiosity and personal growth, while sports and martial arts teach me discipline and inner strength.
 
 [![Check out my profile on GitHub](https://img.shields.io/badge/Check_out_my_profile_on-GitHub-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Federicopiergiacomi)
