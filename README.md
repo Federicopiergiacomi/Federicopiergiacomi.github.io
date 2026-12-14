@@ -1,8 +1,8 @@
-<img src="img/fp_image.jpg" alt="Federico Piergiacomi" width="180">
-
 # Federicopiergiacomi.github.io
 
 # Federico Piergiacomi
+
+<img src="img/fp_image.jpg" alt="Federico Piergiacomi" width="180" align="left" hspace="20" vspace="5">
 
 **24 years old | Public Relations Graduate**
 
