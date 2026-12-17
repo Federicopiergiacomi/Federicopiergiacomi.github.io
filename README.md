@@ -16,6 +16,14 @@ Theory, for me, has never stayed on the page for long. From March 2024 to Septem
 
 Across these experiences I learned to listen closely to clients, handle their requests precisely and on time, and work in an orderly, collaborative way with the team. My toolkit includes strategy implementation, digital platform management, effective communication, problem solving, teamwork, and critical and analytical thinking.
 
+<br clear="all">
+
+### Where I'm studying now
+
+<img src="img/conservatorio.jpg" alt="The Via Conservatorio 7 building in Milan, home of my Master's programme" width="260" align="right" hspace="20" vspace="5">
+
+After my Bachelor's degree in Public Relations, I am now pursuing a Master's degree in *Public and Corporate Communication* (COM) at the University of Milan (UNIMI). The programme is based at Via Conservatorio 7, in Milan.
+
 ### Beyond the work
 
 Off the clock, my playlists are a mix of rock, Italian songwriting (*cantautorato*), and jazz — effortlessly jumping from the folk-rock irony of [**Los Massadores**](https://open.spotify.com/artist/6tC2s8eG0h8e8d3K0f4l9Z) to the late-night melancholy of [**Chet Baker**](https://open.spotify.com/artist/3rxeQlsv0Sc2nyRVz5647V).
