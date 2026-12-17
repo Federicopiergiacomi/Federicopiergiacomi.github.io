@@ -1,0 +1,26 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+$navy: #1B365D;
+$background: #F4F7FB;
+$rule: #C9D6E8;
+
+body,
+.markdown-body {
+  background-color: $background;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: $navy;
+}
+
+h1, h2 {
+  border-bottom-color: $rule;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
